@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transitions - Fruits</title>
+    <style>
+        h1 {
+            text-align: center;
+            color: rgb(5, 5, 80);
+            text-decoration: underline;
+            margin-bottom: 30px;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .fruits {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        /* Common image style */
+        img {
+            width: 200px;
+            height: 160px;
+            border-radius: 10px;
+            transition: transform 1s ease;
+            cursor: pointer;
+        }
+
+        /* Apple - move right */
+        .apple:hover {
+            transform: translateX(100px);
+        }
+
+        /* Banana - move left */
+        .banana:hover {
+            transform: translateX(-100px);
+        }
+
+        /* Guava - move up */
+        .guava:hover {
+            transform: translateY(-100px);
+        }
+
+        /* Orange - move down */
+        .orange:hover {
+            transform: translateY(100px);
+        }
+
+        /* Mango - move diagonally (right + up) */
+        .mango:hover {
+            transform: translate(100px, -100px);
+        }
+    </style>
+</head>
+<body>
+    <h1>Fruits Transitions</h1>
+
+    <div class="fruits">
+        <img class="apple" src="c:/Users/Manoj M P/OneDrive/Desktop/FFT/images/apple.png" alt="Apple">
+        <img class="banana" src="c:/Users/Manoj M P/OneDrive/Desktop/FFT/images/bannana.png" alt="Banana">
+        <img class="guava" src="c:/Users/Manoj M P/OneDrive/Desktop/FFT/images/gauva.png" alt="Guava">
+        <img class="orange" src="c:/Users/Manoj M P/OneDrive/Desktop/FFT/images/orange.jpg" alt="Orange">
+        <img class="mango" src="c:/Users/Manoj M P/OneDrive/Desktop/FFT/images/mango.jpg" alt="Mango">
+    </div>
+
+</body>
+</html>
